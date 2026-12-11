@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xiaoyu · Developer</title>
+<style>
+  :root { --bg:#0b0e14; --card:#141a24; --line:#232c3a; --text:#e6edf3; --muted:#8b98a9; --accent:#4f9cf9; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--text); font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; line-height:1.7; }
+  .wrap { max-width:860px; margin:0 auto; padding:64px 24px 96px; }
+  header { margin-bottom:56px; }
+  .badge { display:inline-block; font-size:12px; letter-spacing:.08em; color:var(--accent); border:1px solid var(--line); border-radius:999px; padding:4px 12px; margin-bottom:20px; }
+  h1 { font-size:40px; letter-spacing:-.02em; }
+  .sub { color:var(--muted); margin-top:12px; font-size:16px; }
+  section { margin-top:56px; }
+  h2 { font-size:14px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); font-weight:600; margin-bottom:20px; }
+  p { color:#c3ccd8; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; transition:border-color .2s; }
+  .card:hover { border-color:var(--accent); }
+  .card h3 { font-size:15px; margin-bottom:8px; }
+  .card p { font-size:14px; color:var(--muted); }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; }
+  .tag { font-size:13px; color:#c3ccd8; background:var(--card); border:1px solid var(--line); border-radius:6px; padding:6px 12px; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  footer { margin-top:72px; padding-top:24px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="badge">PERSONAL SITE</div>
+    <h1>Xiaoyu</h1>
+    <p class="sub">开发者 · 关注 Web 工程、自动化脚本与工具链。</p>
+  </header>
+
+  <section>
+    <h2>关于</h2>
+    <p>做前后端开发与自动化实践，习惯把重复劳动交给脚本处理。这里记录个人项目、技术笔记与正在折腾的东西。</p>
+  </section>
+
+  <section>
+    <h2>项目</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Dev Panel</h3>
+        <p>本地运行的服务管理面板，支持进程监控、日志查看与命令下发，用 Node.js 与 WebSocket 实现实时通道。</p>
+      </div>
+      <div class="card">
+        <h3>Automation Scripts</h3>
+        <p>一组日常自动化脚本，覆盖环境初始化、批量文件处理与任务调度。</p>
+      </div>
+      <div class="card">
+        <h3>UI Experiments</h3>
+        <p>界面与交互实验，探索深色主题、玻璃拟态与移动端适配的实践。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>技能</h2>
+    <div class="tags">
+      <span class="tag">JavaScript</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">Python</span>
+      <span class="tag">MySQL</span>
+      <span class="tag">Linux</span>
+      <span class="tag">Docker</span>
+      <span class="tag">Git</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>联系</h2>
+    <p>邮箱：<a href="mailto:z7727035@gmail.com">z7727035@gmail.com</a></p>
+    <p>GitHub：<a href="https://github.com/z7727035-spec">github.com/z7727035-spec</a></p>
+  </section>
+
+  <footer>© 2026 Xiaoyu · 个人站点，非商业用途</footer>
+</div>
+</body>
+</html>
